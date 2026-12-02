@@ -1,8 +1,8 @@
 # Bearings
 
-*A browser to get your bearings at every breakpoint.*
+*The browser for people who keep websites running smoothly.*
 
-Bearings is a multi-viewport browser for responsive web development: load one URL and see it in many device-sized viewports side by side, with Chromium DevTools for each and a unified console and network drawer across all of them. A Cassel Bear tool.
+Get your bearings at every breakpoint: Bearings loads one URL and shows it in many device-sized viewports side by side, with Chromium DevTools for each and a unified console and network drawer across all of them. A Cassel Bear tool.
 
 ## Download
 
